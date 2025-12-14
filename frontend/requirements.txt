@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+scikit-learn
+
+
+# cd "C:\Users\GURU\OneDrive\Desktop\AI-Powered Directory Management System\backend"
+# dir
+# python -m uvicorn app:app --reload
+
+
+# cd "C:\Users\GURU\OneDrive\Desktop\AI-Powered Directory Management System\frontend"
+# npm start
